@@ -89,7 +89,7 @@ This analysis helps businesses:
 
 ## Project Link
 
-https://public.tableau.com/app/profile/sherifat.ahmed/viz/samplesuperstore_17622113615720/Dashboard1?publish=yes
+https://public.tableau.com/app/profile/sherifat.ahmed/viz/OLISTE-COMMERCEPERFORMANCEDASHBOARD/OLISTDASHBOARD
 
 ## Dashboard Preview
 ![alt text](<Olist E-COMMERCE PERFORMANCE DASHBOARD.PNG>)
